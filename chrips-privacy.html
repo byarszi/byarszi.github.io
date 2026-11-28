@@ -9,11 +9,11 @@
   
   
 
-<link rel="stylesheet" href="style.css?v=2">
-</head><body class="subpage"><div class="wrap"><header class="site-header"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">á</span> by Árszi</a><nav class="site-nav" aria-label="Főmenü / Main navigation"><a href="index.html"><span class="hu-label">Főoldal</span><span class="en-label">Home</span></a><a href="index.html#apps"><span class="hu-label">Alkalmazások</span><span class="en-label">Apps</span></a><a href="adatvedelem.html"><span class="hu-label">Adatvédelem</span><span class="en-label">Privacy</span></a><a href="support.html"><span class="hu-label">Támogatás</span><span class="en-label">Support</span></a></nav></header><div class="page-tools"><nav class="app-nav" aria-label="Alkalmazás / App navigation"><span class="app-name">CHRIPS</span><a href="chrips-privacy.html" aria-current="page"><span class="hu-label">Adatvédelem</span><span class="en-label">Privacy</span></a><a href="support.html"><span class="hu-label">Támogatás</span><span class="en-label">Support</span></a></nav><div class="language-switch" role="group" aria-label="Nyelv / Language"><button id="huBtn" type="button" aria-pressed="true" aria-controls="hu" lang="hu">HU</button><button id="enBtn" type="button" aria-pressed="false" aria-controls="en" lang="en">EN</button></div></div><main>
+<link rel="stylesheet" href="style.css?v=2"><link rel="stylesheet" href="subpages.css?v=1">
+</head><body class="subpage refined-subpage privacy-page" data-bilingual="true"><div class="wrap"><header class="site-header"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">á</span> by Árszi</a><nav class="site-nav" aria-label="Főmenü / Main navigation"><a href="index.html"><span class="hu-label">Főoldal</span><span class="en-label">Home</span></a><a href="index.html#apps"><span class="hu-label">Alkalmazások</span><span class="en-label">Apps</span></a><a href="adatvedelem.html"><span class="hu-label">Adatvédelem</span><span class="en-label">Privacy</span></a><a href="support.html"><span class="hu-label">Támogatás</span><span class="en-label">Support</span></a></nav></header><div class="document-top"><div class="document-heading"><div class="document-identity"><div class="appicon chirps">♫</div><div><span class="document-app">CHRIPS</span><h1><span class="hu-label">Adatvédelmi tájékoztató</span><span class="en-label" lang="en">Privacy policy</span></h1></div></div><div class="language-switch" role="group" aria-label="Nyelv / Language"><a href="#hu" lang="hu" data-language="hu" aria-controls="hu">HU</a><a href="#en" lang="en" data-language="en" aria-controls="en">EN</a></div></div><nav class="app-nav" aria-label="Alkalmazás / App navigation"><a href="chrips-privacy.html" aria-current="page"><span class="hu-label">Adatvédelem</span><span class="en-label">Privacy</span></a><a href="support.html"><span class="hu-label">Támogatás</span><span class="en-label">Support</span></a></nav></div><main>
       <article id="hu" class="content privacy-policy" lang="hu">
         <span class="eyebrow">CHRIPS · iOS</span>
-        <h1>Adatvédelmi tájékoztató</h1>
+        <h2 class="document-title">Adatvédelmi tájékoztató</h2>
         <p class="privacy-intro">A CHRIPS időzített hangjelzéseket biztosító iPhone-alkalmazás. Az alábbi tájékoztató a kiadásra előkészített változat ismert működését írja le.</p>
         <div class="privacy-meta">
           <p><strong>Fejlesztő:</strong> by Árszi</p>
@@ -45,9 +45,9 @@
         <p>Adatvédelmi kérdés esetén írj a <a href="mailto:byarszi@proton.me">byarszi@proton.me</a> címre.</p>
       </article>
 
-      <article id="en" class="content privacy-policy" lang="en" hidden>
+      <article id="en" class="content privacy-policy" lang="en">
         <span class="eyebrow">CHRIPS · iOS</span>
-        <h1>Privacy Policy</h1>
+        <h2 class="document-title">Privacy Policy</h2>
         <p class="privacy-intro">CHRIPS is an iPhone app for scheduled sound alerts. This notice describes the currently understood behavior of the version being prepared for release.</p>
         <div class="privacy-meta">
           <p><strong>Developer:</strong> by Árszi</p>
@@ -79,28 +79,5 @@
         <p>For privacy questions, contact <a href="mailto:byarszi@proton.me">byarszi@proton.me</a>.</p>
       </article>
     </main><footer class="site-footer"><span>© <span id="year">2026</span> by Árszi</span><div><a id="back" href="index.html"><span class="hu-label">Főoldal</span><span class="en-label">Home</span></a><a href="adatvedelem.html"><span class="hu-label">Adatvédelem</span><span class="en-label">Privacy</span></a><a id="support" href="support.html"><span class="hu-label">Támogatás</span><span class="en-label">Support</span></a><a href="mailto:byarszi@proton.me"><span class="hu-label">E-mail</span><span class="en-label">Email</span></a></div></footer></div>
-<script>
-    (function () {
-      const hu = document.getElementById('hu');
-      const en = document.getElementById('en');
-      const huBtn = document.getElementById('huBtn');
-      const enBtn = document.getElementById('enBtn');
-      const back = document.getElementById('back');
-      const support = document.getElementById('support');
-      function setLanguage(lang) {
-        const isHu = lang === 'hu';
-        hu.hidden = !isHu;
-        en.hidden = isHu;
-        huBtn.setAttribute('aria-pressed', String(isHu));
-        enBtn.setAttribute('aria-pressed', String(!isHu));
-        document.documentElement.lang = isHu ? 'hu' : 'en';
-        document.title = isHu ? 'CHRIPS | Adatvédelem – by Árszi' : 'CHRIPS | Privacy Policy – by Árszi';
-        back.textContent = isHu ? 'Főoldal' : 'Home';
-        support.textContent = isHu ? 'Támogatás' : 'Support';
-      }
-      huBtn.addEventListener('click', function () { setLanguage('hu'); });
-      enBtn.addEventListener('click', function () { setLanguage('en'); });
-      setLanguage(new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'hu');
-    }());
-  </script>
-<script src="site.js" defer></script></body></html>
+
+<script src="site.js" defer></script><script src="subpages.js?v=1" defer></script></body></html>
