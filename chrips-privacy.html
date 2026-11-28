@@ -1,69 +1,16 @@
 <!doctype html>
-<html lang="hu">
-<head>
+<html lang="hu"><head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f7fa">
   <meta name="description" content="CHRIPS – adatvédelmi tájékoztató / Privacy Policy">
   <title>CHRIPS | Adatvédelem – by Árszi</title>
-  <!-- A SwiftPix oldallal közös GitHub Pages stíluslap. -->
-  <link rel="stylesheet" href="style.css">
-  <style>
-    /* Csak a CHRIPS két nyelvének kapcsolója igényel külön stílust. */
-    .language-switch {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      padding: 4px;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      background: var(--surface);
-      flex-shrink: 0;
-    }
-    .language-switch button {
-      padding: 7px 14px;
-      border: 0;
-      border-radius: 999px;
-      background: transparent;
-      color: var(--muted);
-      font: inherit;
-      font-size: 14px;
-      font-weight: 700;
-      line-height: 1.3;
-      cursor: pointer;
-    }
-    .language-switch button[aria-pressed="true"] {
-      background: var(--accent2);
-      color: var(--surface);
-    }
-    a:focus-visible, button:focus-visible {
-      outline: 3px solid var(--accent);
-      outline-offset: 3px;
-    }
-    .privacy-intro { font-size: 17px; }
-    .privacy-meta { margin: 22px 0 30px; }
-    .privacy-meta p { margin: 4px 0; }
-    .privacy-policy h2:first-of-type { margin-top: 30px; }
-    [hidden] { display: none !important; }
-    @media (max-width: 650px) {
-      .language-switch { align-self: flex-start; }
-      .privacy-intro { font-size: 16px; }
-    }
-  </style>
-</head>
-<body>
-  <div class="wrap">
-    <header>
-      <a class="brand" href="index.html"><span class="mark" aria-hidden="true">á</span> by Árszi</a>
-      <nav aria-label="Language / Nyelv">
-        <div class="language-switch" role="group" aria-label="Language / Nyelv">
-          <button id="huBtn" type="button" aria-pressed="true" aria-controls="hu">HU</button>
-          <button id="enBtn" type="button" aria-pressed="false" aria-controls="en">EN</button>
-        </div>
-      </nav>
-    </header>
+  
+  
+  
 
-    <main>
+<link rel="stylesheet" href="style.css?v=2">
+</head><body class="subpage"><div class="wrap"><header class="site-header"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">á</span> by Árszi</a><nav class="site-nav" aria-label="Főmenü / Main navigation"><a href="index.html"><span class="hu-label">Főoldal</span><span class="en-label">Home</span></a><a href="index.html#apps"><span class="hu-label">Alkalmazások</span><span class="en-label">Apps</span></a><a href="adatvedelem.html"><span class="hu-label">Adatvédelem</span><span class="en-label">Privacy</span></a><a href="support.html"><span class="hu-label">Támogatás</span><span class="en-label">Support</span></a></nav></header><div class="page-tools"><nav class="app-nav" aria-label="Alkalmazás / App navigation"><span class="app-name">CHRIPS</span><a href="chrips-privacy.html" aria-current="page"><span class="hu-label">Adatvédelem</span><span class="en-label">Privacy</span></a><a href="support.html"><span class="hu-label">Támogatás</span><span class="en-label">Support</span></a></nav><div class="language-switch" role="group" aria-label="Nyelv / Language"><button id="huBtn" type="button" aria-pressed="true" aria-controls="hu" lang="hu">HU</button><button id="enBtn" type="button" aria-pressed="false" aria-controls="en" lang="en">EN</button></div></div><main>
       <article id="hu" class="content privacy-policy" lang="hu">
         <span class="eyebrow">CHRIPS · iOS</span>
         <h1>Adatvédelmi tájékoztató</h1>
@@ -131,14 +78,8 @@
         <h2>8. Contact</h2>
         <p>For privacy questions, contact <a href="mailto:byarszi@proton.me">byarszi@proton.me</a>.</p>
       </article>
-    </main>
-
-    <footer>
-      <span>© by Árszi</span>
-      <div><a id="back" href="index.html">Főoldal</a><a id="support" href="support.html">Támogatás</a></div>
-    </footer>
-  </div>
-  <script>
+    </main><footer class="site-footer"><span>© <span id="year">2026</span> by Árszi</span><div><a id="back" href="index.html"><span class="hu-label">Főoldal</span><span class="en-label">Home</span></a><a href="adatvedelem.html"><span class="hu-label">Adatvédelem</span><span class="en-label">Privacy</span></a><a id="support" href="support.html"><span class="hu-label">Támogatás</span><span class="en-label">Support</span></a><a href="mailto:byarszi@proton.me"><span class="hu-label">E-mail</span><span class="en-label">Email</span></a></div></footer></div>
+<script>
     (function () {
       const hu = document.getElementById('hu');
       const en = document.getElementById('en');
@@ -162,5 +103,4 @@
       setLanguage(new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'hu');
     }());
   </script>
-</body>
-</html>
+<script src="site.js" defer></script></body></html>
