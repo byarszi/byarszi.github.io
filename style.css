@@ -52,3 +52,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 :target{scroll-margin-top:20px}
 @media(max-width:650px){.site-header{align-items:flex-start;flex-direction:column}.site-nav{gap:3px}.site-nav a{padding:8px 9px;font-size:13px}.page-tools{padding:8px;gap:8px}.app-name{width:100%;margin:4px 8px}.directory{grid-template-columns:1fr}.page-lead{padding:18px;gap:12px}.page-lead img{width:52px;height:52px;border-radius:14px}.site-footer{align-items:flex-start}.hero{padding:65px 0 70px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Bilingual homepage: retain the original hero colors and grid. */
+.home-page .hero h1>.hu-label,.home-page .hero h1>.en-label{color:var(--ink)}
+.home-page .site-header .language-switch{flex-shrink:0}
+.language-switch a[aria-current=true]{background:var(--accent2);color:var(--on-accent);text-decoration:none}
