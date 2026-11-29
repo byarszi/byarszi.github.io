@@ -31,7 +31,7 @@
 .directory-copy>span{font-size:13px;line-height:1.5;color:var(--muted)}
 .refined-subpage .directory-arrow{top:50%;transform:translateY(-50%)}
 .refined-subpage .support-directory{margin-top:26px}
-.refined-subpage #tuzoltonaptar{border-top:1px solid var(--line);margin-top:32px;padding-top:4px}
+.refined-subpage section#tuzoltonaptar{border-top:1px solid var(--line);margin-top:32px;padding-top:4px}
 .refined-subpage .document-card>.content{padding:0;margin:0}
 .refined-subpage .site-footer{max-width:var(--document-width);margin:auto}
 .refined-subpage [hidden]{display:none!important}
