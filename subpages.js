@@ -7,7 +7,7 @@
    const isEn=lang==='en';hu.hidden=isEn;en.hidden=!isEn;
    document.documentElement.lang=isEn?'en':'hu';
    switches.forEach(a=>{if(a.dataset.language===lang)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});
-   document.querySelectorAll('.app-nav a').forEach(a=>{const url=new URL(a.getAttribute('href'),location.href);if(url.origin===location.origin&&/^(swiftcalc(?:-privacy|-support)?|swiftcalling-(privacy|support)|chrips-privacy|tuzoltonaptar-privacy)\.html$/.test(url.pathname.split('/').pop())){if(isEn)url.searchParams.set('lang','en');else url.searchParams.delete('lang');a.href=url.pathname+url.search+url.hash;}});
+   document.querySelectorAll('.app-nav a').forEach(a=>{const url=new URL(a.getAttribute('href'),location.href);if(url.origin===location.origin&&/^(?:swiftcalc|swiftcalling|swiftpix|chrips|radiomester|tuzoltonaptar)(?:-privacy|-support)?\.html$|^privacy\.html$/.test(url.pathname.split('/').pop())){if(isEn)url.searchParams.set('lang','en');else url.searchParams.delete('lang');a.href=url.pathname+url.search+url.hash;}});
  }
  function current(){const hash=location.hash.slice(1);return hash==='en'||hash==='hu'?hash:new URLSearchParams(location.search).get('lang')==='en'?'en':'hu';}
  function choose(lang){setLanguage(lang);const u=new URL(location.href);u.hash=lang;if(lang==='en')u.searchParams.set('lang','en');else u.searchParams.delete('lang');history.pushState(null,'',u);document.querySelector('.document-top').scrollIntoView({block:'start'});}
