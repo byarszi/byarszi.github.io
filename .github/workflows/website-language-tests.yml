@@ -19,6 +19,11 @@ jobs:
           git add -A
           python3 tools/generate_languages.py
           git diff --exit-code
+      - name: Report generated changes
+        run: |
+          git diff --cached --name-only
+          git diff --cached --stat
+          git diff --cached --unified=0
       - name: Install browser test runner
         run: |
           npm install --no-save --package-lock=false playwright@1.58.2
