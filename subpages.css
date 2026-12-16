@@ -24,6 +24,8 @@
 .refined-subpage main strong,.refined-subpage main b{color:var(--ink)}
 .refined-subpage .privacy-meta,.refined-subpage .meta{border-radius:16px;border-left:3px solid var(--accent);padding:17px 20px}
 .refined-subpage .directory-link{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;gap:12px;padding:16px 30px 16px 14px;min-height:90px}
+/* Testing cards have text and links, not a separate icon column. */
+.refined-subpage .directory>div.directory-link{grid-template-columns:minmax(0,1fr);align-content:start;gap:6px;min-width:0}
 .directory-icon .appicon{width:44px;height:44px;border-radius:14px;font-size:23px}
 .directory-icon svg{width:23px;height:23px}
 .directory-copy{display:flex;flex-direction:column;gap:4px}
